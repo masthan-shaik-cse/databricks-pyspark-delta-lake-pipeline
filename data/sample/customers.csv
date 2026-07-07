@@ -1,0 +1,9 @@
+customer_id,customer_name,email_domain,city,state,signup_date
+C001,Aarav Reddy,example.com,Hyderabad,Telangana,2025-01-05
+C002,Diya Sharma,example.com,Bengaluru,Karnataka,2025-01-10
+C003,Vihaan Patel,example.com,Pune,Maharashtra,2025-01-15
+C004,Meera Iyer,example.com,Chennai,Tamil Nadu,2025-02-01
+C005,Sara Ali,example.com,Delhi,Delhi,2025-02-11
+C006,Kabir Khan,example.com,Mumbai,Maharashtra,2025-02-19
+C007,Nisha Gupta,example.com,Jaipur,Rajasthan,2025-03-02
+C008,Rohan Das,example.com,Kolkata,West Bengal,2025-03-12

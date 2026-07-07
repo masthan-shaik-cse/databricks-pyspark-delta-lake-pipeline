@@ -1,0 +1,7 @@
+product_id,product_name,category,list_price,active_flag
+P001,Wireless Mouse,Accessories,799.00,Y
+P002,USB Keyboard,Accessories,1199.00,Y
+P003,Laptop Stand,Office,1499.00,Y
+P004,Bluetooth Speaker,Audio,2499.00,Y
+P005,HD Webcam,Office,3299.00,Y
+P006,Travel Adapter,Travel,699.00,Y

@@ -1,0 +1,86 @@
+[
+  {
+    "order_id": "O001",
+    "customer_id": "C001",
+    "order_date": "2025-04-01",
+    "order_status": "Delivered",
+    "order_channel": "Mobile"
+  },
+  {
+    "order_id": "O002",
+    "customer_id": "C002",
+    "order_date": "2025-04-02",
+    "order_status": "Created",
+    "order_channel": "Store"
+  },
+  {
+    "order_id": "O003",
+    "customer_id": "C003",
+    "order_date": "2025-04-03",
+    "order_status": "Cancelled",
+    "order_channel": "Web"
+  },
+  {
+    "order_id": "O004",
+    "customer_id": "C004",
+    "order_date": "2025-04-04",
+    "order_status": "Delivered",
+    "order_channel": "Mobile"
+  },
+  {
+    "order_id": "O005",
+    "customer_id": "C005",
+    "order_date": "2025-04-05",
+    "order_status": "Delivered",
+    "order_channel": "Store"
+  },
+  {
+    "order_id": "O006",
+    "customer_id": "C006",
+    "order_date": "2025-04-06",
+    "order_status": "Created",
+    "order_channel": "Web"
+  },
+  {
+    "order_id": "O007",
+    "customer_id": "C007",
+    "order_date": "2025-04-07",
+    "order_status": "Cancelled",
+    "order_channel": "Mobile"
+  },
+  {
+    "order_id": "O008",
+    "customer_id": "C008",
+    "order_date": "2025-04-08",
+    "order_status": "Delivered",
+    "order_channel": "Store"
+  },
+  {
+    "order_id": "O009",
+    "customer_id": "C001",
+    "order_date": "2025-04-09",
+    "order_status": "Delivered",
+    "order_channel": "Web"
+  },
+  {
+    "order_id": "O010",
+    "customer_id": "C002",
+    "order_date": "2025-04-10",
+    "order_status": "Created",
+    "order_channel": "Mobile"
+  },
+  {
+    "order_id": "O011",
+    "customer_id": "C003",
+    "order_date": "2025-04-11",
+    "order_status": "Cancelled",
+    "order_channel": "Store"
+  },
+  {
+    "order_id": "O012",
+    "customer_id": "C004",
+    "order_date": "2025-04-12",
+    "order_status": "Delivered",
+    "order_channel": "Web"
+  }
+]
