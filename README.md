@@ -65,16 +65,13 @@ In Databricks, upload the generated files to a path such as `/FileStore/data_eng
 ## 10. Monitoring and Troubleshooting
 Use Databricks notebook run output, table row counts, Delta history, and Spark SQL validation queries to troubleshoot failures. Common issues are wrong file paths, missing headers, incorrect date formats, or uncreated Delta table paths.
 
-## 11. Screenshots
-Screenshots are not faked. Add Databricks notebook, Delta table, and SQL result screenshots to `docs/screenshots/` after running the project.
-
-## 12. Key Learnings
+## 11. Key Learnings
 - How to structure a Bronze, Silver, and Gold lakehouse workflow.
 - How PySpark transformations support data cleaning.
 - How Spark SQL views support reporting.
 - How Delta Lake supports DML, history, restore, and SCD patterns.
 
-## 13. Future Improvements
+## 12. Future Improvements
 - Add more realistic late-arriving data scenarios.
 - Add incremental load parameters.
 - Add more business validations for returns and cancelled orders.
