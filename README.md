@@ -38,14 +38,35 @@ sql/                         Spark SQL view and Delta examples
 ## 6. Dataset
 The synthetic e-commerce dataset includes customers, orders, order items, products, product updates, and customer address changes. It is small enough for interviews and local review.
 
-### Output Images
-These charts are generated from the synthetic e-commerce sample data included in this repository.
+### Analytics Output Images & Artifacts
+This section shows sample analytical outputs generated from the synthetic e-commerce data after the Bronze, Silver, and Gold layer design. These visuals represent the type of business-ready outputs produced from the Databricks transformation flow.
 
-![Gold daily sales trend](docs/output_images/ecommerce-daily-sales-gold.png)
+---
 
-![Gold product revenue performance](docs/output_images/ecommerce-product-revenue-gold.png)
+#### Gold Daily Sales Trend Output
+Shows daily sales movement from delivered orders. This is the type of trend output that can be produced from the Gold layer for business reporting.
 
-![Gold customer lifetime value](docs/output_images/ecommerce-customer-ltv-gold.png)
+<p align="center">
+  <img src="docs/output_images/ecommerce-daily-sales-gold.png" alt="Gold daily sales trend" width="900">
+</p>
+
+---
+
+#### Gold Product Revenue Performance Output
+Ranks products by revenue after joining order items with product details. This output demonstrates how Silver joins can support Gold-level product analytics.
+
+<p align="center">
+  <img src="docs/output_images/ecommerce-product-revenue-gold.png" alt="Gold product revenue performance" width="900">
+</p>
+
+---
+
+#### Gold Customer Lifetime Value Output
+Shows customer-level lifetime value based on completed sales. This demonstrates how the Gold layer can prepare customer analytics for downstream reporting.
+
+<p align="center">
+  <img src="docs/output_images/ecommerce-customer-ltv-gold.png" alt="Gold customer lifetime value" width="900">
+</p>
 
 ## 7. Processing Flow
 1. Generate sample data.
