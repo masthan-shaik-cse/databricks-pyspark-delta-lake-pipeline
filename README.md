@@ -38,6 +38,15 @@ sql/                         Spark SQL view and Delta examples
 ## 6. Dataset
 The synthetic e-commerce dataset includes customers, orders, order items, products, product updates, and customer address changes. It is small enough for interviews and local review.
 
+### Output Images
+These charts are generated from the synthetic e-commerce sample data included in this repository.
+
+![Gold daily sales trend](docs/output_images/ecommerce-daily-sales-gold.png)
+
+![Gold product revenue performance](docs/output_images/ecommerce-product-revenue-gold.png)
+
+![Gold customer lifetime value](docs/output_images/ecommerce-customer-ltv-gold.png)
+
 ## 7. Processing Flow
 1. Generate sample data.
 2. Upload sample files to DBFS or ADLS.
