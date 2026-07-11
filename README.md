@@ -25,6 +25,9 @@ Raw CSV and JSON files are uploaded to DBFS or ADLS. Databricks notebooks ingest
 
 See `docs/architecture.md` for the full flow.
 
+### End-to-End System Architecture
+![Databricks Medallion Architecture Flow](docs/architecture_diagrams/databricks-medallion-flow.png)
+
 ## 5. Folder Structure
 ```text
 notebooks/                   Databricks notebook source files
