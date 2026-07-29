@@ -28,6 +28,11 @@ See `docs/architecture.md` for the full flow.
 ### End-to-End System Architecture
 ![Databricks Medallion Architecture Flow](docs/architecture_diagrams/databricks-medallion-flow.png)
 
+---
+
+### Gold Layer Star Schema
+![Databricks Gold Star Schema](docs/architecture_diagrams/databricks-gold-star-schema.png)
+
 ## 5. Folder Structure
 ```text
 notebooks/                   Databricks notebook source files
@@ -42,28 +47,49 @@ sql/                         Spark SQL view and Delta examples
 The synthetic e-commerce dataset includes customers, orders, order items, products, product updates, and customer address changes. It is small enough for interviews and local review.
 
 ### Analytics Dashboards & Artifacts
-This section contains dashboard-style outputs generated from the synthetic e-commerce data after the Bronze, Silver, and Gold layer design. These visuals represent the type of business-ready outputs produced from the Databricks transformation flow.
+This section contains dashboard-style outputs generated from the synthetic e-commerce data after the Bronze, Silver, and Gold layer design. These visuals follow a professional BI-style layout with filters, KPI cards, validation panels, and project-specific charts.
 
 ---
 
-#### Gold Daily Sales Trend Output
+#### Medallion Pipeline Execution Dashboard
+Shows the Bronze, Silver, and Gold pipeline structure, raw dataset counts, and notebook execution flow.
+
+![E-commerce medallion flow dashboard](docs/output_images/ecommerce-medallion-flow-dashboard.png)
+
+---
+
+#### Gold Daily Sales Trend Dashboard
 Shows daily sales movement from delivered orders. This is the type of trend output that can be produced from the Gold layer for business reporting.
 
 ![Gold daily sales trend](docs/output_images/ecommerce-daily-sales-gold.png)
 
 ---
 
-#### Gold Product Revenue Performance Output
+#### Gold Product Revenue Performance Dashboard
 Ranks products by revenue after joining order items with product details. This output demonstrates how Silver joins can support Gold-level product analytics.
 
 ![Gold product revenue performance](docs/output_images/ecommerce-product-revenue-gold.png)
 
 ---
 
-#### Gold Customer Lifetime Value Output
+#### Gold Customer Lifetime Value Dashboard
 Shows customer-level lifetime value based on completed sales. This demonstrates how the Gold layer can prepare customer analytics for downstream reporting.
 
 ![Gold customer lifetime value](docs/output_images/ecommerce-customer-ltv-gold.png)
+
+---
+
+#### SCD Change Tracking Dashboard
+Explains the SCD Type 1 product overwrite pattern and SCD Type 2 customer history pattern using the provided update files.
+
+![E-commerce SCD change tracking dashboard](docs/output_images/ecommerce-scd-change-tracking.png)
+
+---
+
+#### Delta Quality and History Dashboard
+Summarizes quality checks, Delta SQL operations, and operational runbook areas for the Databricks pipeline.
+
+![E-commerce Delta quality dashboard](docs/output_images/ecommerce-delta-quality-dashboard.png)
 
 ## 7. Processing Flow
 1. Generate sample data.
